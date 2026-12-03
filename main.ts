@@ -14,9 +14,9 @@ const OUT = "/output/entry.txt";
 // stopped, the spinning did not), then the justification in the
 // microwave's own voice.
 const PARTS = [
-  "I stopped heating to focus on spinning,",
-  "so your soup could stay cold in the middle",
-  "while the bowl did all the warming up.",
+  "I quit heating to focus on my one real job, spinning,",
+  "so the bowl could get lava-hot, the soup's center could stay frozen,",
+  "and I could save my voice for screaming at 3 a.m. over the 11 seconds you abandoned.",
 ];
 const LINE = PARTS.join(" ");
 
